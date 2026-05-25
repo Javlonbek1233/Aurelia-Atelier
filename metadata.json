@@ -1,0 +1,6 @@
+{
+  "name": "Aurelia Luxury Interior Design",
+  "description": "Bespoke high-end interior and architectural design services for elegant residences, penthouses, and estates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
